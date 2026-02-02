@@ -22,7 +22,7 @@ public class MenuItem {
     @Column(nullable = false)
     private String name;
 
-    private String description;
+    private String description ;
 
     @Column(nullable = false)
     private Double price;
